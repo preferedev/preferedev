@@ -26,21 +26,21 @@
 </p>
 
 <p>
-  <a href="https://cordgeist.preferedev.xyz"><img src="./assets/projects/cordgeist.png" width="28" height="28" alt=""></a>
+  <a href="https://cordgeist.preferedev.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/cordgeist.png"><img src="./assets/projects/cordgeist-light.png" width="28" height="28" alt=""></picture></a>
   &nbsp;
   <a href="https://cordgeist.preferedev.xyz"><strong>Cordgeist</strong></a><br>
   <sub>Give your agent a phone · Nov 2026</sub>
 </p>
 
 <p>
-  <a href="https://huggingface.co/preferedev/gpt-oss-apex"><img src="./assets/projects/apex.png" width="28" height="28" alt=""></a>
+  <a href="https://huggingface.co/preferedev/gpt-oss-apex"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/apex.png"><img src="./assets/projects/apex-light.png" width="28" height="28" alt=""></picture></a>
   &nbsp;
   <a href="https://huggingface.co/preferedev/gpt-oss-apex"><strong>GPT-OSS Apex</strong></a><br>
   <sub>Post-Trained gpt-oss · Dec 2026</sub>
 </p>
 
 <p>
-  <a href="https://huggingface.co/preferedev/Roblox-Coder-v2_gguf"><img src="./assets/projects/roblox-coder.png" width="28" height="28" alt=""></a>
+  <a href="https://huggingface.co/preferedev/Roblox-Coder-v2_gguf"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/roblox-coder.png"><img src="./assets/projects/roblox-coder-light.png" width="28" height="28" alt=""></picture></a>
   &nbsp;
   <a href="https://huggingface.co/preferedev/Roblox-Coder-v2_gguf"><strong>Roblox-Coder v2</strong></a><br>
   <sub>Post-Trained Luau coding model · Jun 2026</sub>
