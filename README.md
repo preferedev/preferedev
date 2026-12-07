@@ -19,7 +19,7 @@
 <h3>My work</h3>
 
 <p>
-  <a href="https://github.com/preferedev/warden"><img src="./assets/projects/warden.png" width="28" height="28" alt=""></a>
+  <a href="https://github.com/outlierstudio/warden"><img src="./assets/projects/warden.png" width="28" height="28" alt=""></a>
   &nbsp;
   <a href="https://github.com/preferedev/warden"><strong>Warden</strong></a><br>
   <sub>An Agentic support dashboard</sub>
