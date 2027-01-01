@@ -16,6 +16,6 @@
 </p>
 
 <p>
-  17, highschooler.<br>
-  I run <a href="https://withmoryn.com">Moryn</a>, and ship <a href="https://github.com/preferedev">oss</a>.
+  17, Co-Founder at <a href="https://forchangestudio.com">ForChangeStudio.com</a><br>
+  I ship <a href="https://github.com/preferedev">oss</a> and post-train LLMs on <a href="">HuggingFace (30k+ downloads)</a>.
 </p>
