@@ -17,5 +17,5 @@
 
 <p>
   17, Co-Founder at <a href="https://forchangestudio.com">ForChangeStudio.com</a><br>
-  I ship <a href="https://github.com/preferedev">oss</a> and post-train LLMs on <a href="">HuggingFace (30k+ downloads)</a>.
+  I ship <a href="https://github.com/preferedev">oss</a> and post-train LLMs on <a href="">HuggingFace</a> (30k+ downloads).
 </p>
